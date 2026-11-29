@@ -64,6 +64,9 @@
       - [CSOD10K for Condition-Constrained SOD](#csod10k-for-condition-constrained-sod)
       - [MAS3K for Marine Animal Segmentation](#mas3k-for-marine-animal-segmentation)
       - [RMAS for Marine Animal Segmentation](#rmas-for-marine-animal-segmentation)
+      - [UFO-120](#ufo-120)
+      - [USIS10K](#usis10k)
+      - [USIS16K](#usis16k)
     - [Dichotomous Image Segmentation](#dichotomous-image-segmentation)
       - [DIS5K](#dis5k)
     - [High-Resolution Saliency](#high-resolution-saliency)
@@ -162,6 +165,11 @@
       - [Object Extraction Dataset](#object-extraction-dataset)
       - [Clothing Co-Parsing (CCP) Dataset](#clothing-co-parsing-ccp-dataset)
       - [People segmentation dataset](#people-segmentation-dataset)
+    - [Underwater Semantic Segmentation](#underwater-semantic-segmentation)
+      - [SUIM](#suim)
+    - [Underwater Instance Segmentation](#underwater-instance-segmentation)
+      - [UIIS](#uiis)
+      - [UIIS10K](#uiis10k)
   - [Matting](#matting)
     - [alphamatting.com](#alphamattingcom)
     - [Composition-1k: Deep Image Matting](#composition-1k-deep-image-matting)
@@ -923,6 +931,51 @@ RMAS is a real-world marine animal segmentation dataset with 3,014 underwater im
 <summary>中文介绍</summary>
 
 RMAS 是一个真实世界海洋动物分割数据集，包含 3,014 张水下图像，图像来自 SUIM、UFO、DeepFish 和 URPC 等多个水下图像处理数据集。每张图像都具有像素级掩码和类别标签。标注将海洋动物划分为海产品、大型鱼类、小型鱼类、海龟和其他动物五个大类，同时覆盖多样场景和不同的图像退化模式。
+
+</details>
+
+#### UFO-120
+
+* Paper: [Simultaneous Enhancement and Super-Resolution of Underwater Imagery for Improved Visual Perception](https://arxiv.org/abs/2002.01155) (RSS 2020)
+* Project: [https://irvlab.cs.umn.edu/projects/deep-sesr](https://irvlab.cs.umn.edu/projects/deep-sesr) / [https://github.com/xahidbuffon/Deep-SESR](https://github.com/xahidbuffon/Deep-SESR)
+* Download: See the [official dataset page](https://irvlab.cs.umn.edu/resources/ufo-120-dataset).
+
+UFO-120 is an underwater dataset built for simultaneous enhancement and super-resolution, and it also ships human-annotated saliency maps. It contains 1,500 paired samples for training/validation and 120 paired samples for testing. Each sample includes a high-resolution clean image (640 × 480), a low-resolution distorted input, and a ground-truth saliency mask of salient foreground pixels, so it can also be used to train or evaluate underwater saliency prediction models.
+
+<details>
+<summary>中文介绍</summary>
+
+UFO-120 是一个面向水下图像增强与超分辨率联合任务构建的数据集，同时提供人工标注的显著性图。它包含 1,500 对训练/验证样本和 120 对测试样本。每个样本包括高分辨率清晰图像（640 × 480）、低分辨率退化输入以及显著前景像素的真值掩码，因此也可用于训练或评估水下显著性预测模型。
+
+</details>
+
+#### USIS10K
+
+* Paper: [Diving into Underwater: Segment Anything Model Guided Underwater Salient Instance Segmentation and A Large-scale Dataset](https://arxiv.org/abs/2406.06039) (ICML 2024)
+* Project: [https://github.com/LiamLian0727/USIS10K](https://github.com/LiamLian0727/USIS10K)
+* Download: See the [official repository](https://github.com/LiamLian0727/USIS10K) for Baidu Netdisk, Google Drive, and [Hugging Face](https://huggingface.co/datasets/LiamLian0727/USIS10K) links.
+
+USIS10K is a large-scale underwater salient instance segmentation dataset containing 10,632 images with pixel-level salient instance masks from diverse underwater scenes. It covers 7 categories: fish, coral reefs, underwater plants, human divers, robots, underwater ruins, and seafloor reefs. The data are split 7:1.5:1.5 into training, validation, and test sets, and the annotations are released in COCO-style format in both class-agnostic and multi-class versions.
+
+<details>
+<summary>中文介绍</summary>
+
+USIS10K 是一个大规模水下显著实例分割数据集，包含 10,632 张来自多样水下场景、带有像素级显著实例掩码的图像。数据涵盖鱼类、珊瑚礁、水下植物、潜水员、机器人、水下遗迹和海底礁石 7 个类别。数据按 7:1.5:1.5 划分为训练集、验证集和测试集，标注以 COCO 格式发布，并提供类别无关与多类别两个版本。
+
+</details>
+
+#### USIS16K
+
+* Paper: [USIS16K: High-Quality Dataset for Underwater Salient Instance Segmentation](https://arxiv.org/abs/2506.19472) (arXiv 2025)
+* Project: [https://github.com/LinHong-HIT/USIS16K](https://github.com/LinHong-HIT/USIS16K)
+* Download: See the Google Drive link in the [official repository](https://github.com/LinHong-HIT/USIS16K).
+
+USIS16K is a high-quality underwater salient instance segmentation dataset with 16,151 high-resolution images covering 158 object categories grouped into 11 super-categories. Each image is annotated with bounding boxes, pixel-level salient object masks, instance-level masks, and category labels, and eye-tracking gaze data were used to decide which objects are salient. It comes from the same group as USOD10K and is intended for academic research only.
+
+<details>
+<summary>中文介绍</summary>
+
+USIS16K 是一个高质量水下显著实例分割数据集，包含 16,151 张高分辨率图像，覆盖 158 个目标类别，并归为 11 个超类。每张图像都标注了边界框、像素级显著目标掩码、实例级掩码和类别标签，并借助眼动注视数据确定哪些目标是显著的。该数据集与 USOD10K 出自同一团队，仅限学术研究使用。
 
 </details>
 
@@ -2197,6 +2250,55 @@ The dataset used in this paper is finely labeled manually for the purpose of for
 <summary>中文介绍</summary>
 
 本文使用的数据集是为了前景分割而手动精细标记的。训练集中有 5,389 张图像。任务是分割图像中最显著的人物，包括他/她的衣服，例如长裙和帽子，以及他/她手中的任何物体，例如手提包。这些图像有多种来源，例如街拍、广告和新闻。这些图像中的人物在比例和姿势方面差异很大。为了训练我们的模型，我们从训练集中随机挑选 500 张图像进行验证。测试集不是公开的，因此无法使用这些数据来训练模型。
+
+</details>
+
+### Underwater Semantic Segmentation
+
+#### SUIM
+
+* Paper: [Semantic Segmentation of Underwater Imagery: Dataset and Benchmark](https://arxiv.org/abs/2004.01241) (IROS 2020)
+* Project: [https://github.com/IRVLab/SUIM](https://github.com/IRVLab/SUIM)
+* Download: See the [official dataset page](http://irvlab.cs.umn.edu/resources/suim-dataset).
+
+SUIM is an underwater semantic segmentation dataset with 1,525 pixel-annotated images for training/validation and 110 images for benchmark testing. The images were collected during oceanic explorations and human-robot collaborative experiments. Pixels are labeled into 8 classes: waterbody background, human divers, aquatic plants and sea-grass, wrecks and ruins, robots and instruments, reefs and invertebrates, fish and vertebrates, and sea-floor and rocks. It is also one of the image sources of RMAS.
+
+<details>
+<summary>中文介绍</summary>
+
+SUIM 是一个水下语义分割数据集，包含 1,525 张用于训练/验证的像素级标注图像，以及 110 张基准测试图像。图像采集自海洋探索和人机协作实验。像素被标注为 8 个类别：水体背景、潜水员、水生植物与海草、沉船与遗迹、机器人与仪器、礁石与无脊椎动物、鱼类与脊椎动物、海床与岩石。它也是 RMAS 的图像来源之一。
+
+</details>
+
+### Underwater Instance Segmentation
+
+#### UIIS
+
+* Paper: [WaterMask: Instance Segmentation for Underwater Imagery](https://openaccess.thecvf.com/content/ICCV2023/html/Lian_WaterMask_Instance_Segmentation_for_Underwater_Imagery_ICCV_2023_paper.html) (ICCV 2023)
+* Project: [https://github.com/LiamLian0727/WaterMask](https://github.com/LiamLian0727/WaterMask)
+* Download: See the [official repository](https://github.com/LiamLian0727/WaterMask) for Baidu Netdisk, Google Drive, and [Hugging Face](https://huggingface.co/datasets/LiamLian0727/UIIS) links.
+
+UIIS is the first underwater image instance segmentation dataset, providing 4,628 images with pixel-level instance annotations in 7 categories. It is split into 3,937 training images and 691 test images, with COCO-style annotations.
+
+<details>
+<summary>中文介绍</summary>
+
+UIIS 是首个水下图像实例分割数据集，提供 4,628 张图像，包含 7 个类别的像素级实例标注。数据划分为 3,937 张训练图像和 691 张测试图像，标注采用 COCO 格式。
+
+</details>
+
+#### UIIS10K
+
+* Paper: [Advancing Marine Research: UWSAM Framework and UIIS10K Dataset for Precise Underwater Instance Segmentation](https://arxiv.org/abs/2505.15581)
+* Project: [https://github.com/LiamLian0727/UIIS10K](https://github.com/LiamLian0727/UIIS10K)
+* Download: See the [official repository](https://github.com/LiamLian0727/UIIS10K) for Baidu Netdisk, Google Drive, and [Hugging Face](https://huggingface.co/datasets/LiamLian0727/UIIS10K) links.
+
+UIIS10K is a large-scale underwater instance segmentation dataset containing 10,048 images with 41,862 pixel-level instance masks in 10 categories: fish, reptiles, artiodactyla, mollusks, corals, plants, garbage, ruins, robots, and humans. The data are split at roughly 8:2 into training and test sets, and the annotations are provided in COCO-style format with category labels and bounding boxes.
+
+<details>
+<summary>中文介绍</summary>
+
+UIIS10K 是一个大规模水下实例分割数据集，包含 10,048 张图像和 41,862 个像素级实例掩码，覆盖鱼类、爬行动物、偶蹄类、软体动物、珊瑚、植物、垃圾、遗迹、机器人和人类 10 个类别。数据按约 8:2 划分为训练集和测试集，标注采用 COCO 格式，并提供类别标签和边界框。
 
 </details>
 
