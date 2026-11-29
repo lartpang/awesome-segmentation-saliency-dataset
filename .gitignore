@@ -1,0 +1,6 @@
+*.lock
+.claude/
+.agents/
+.vscode/
+blobs/
+.DS_Store
